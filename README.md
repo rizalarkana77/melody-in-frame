@@ -1,5 +1,9 @@
 # Melody in Frame — Show Your SYMPHONY Prelude Notes
 
+![make.fun](https://make.fun/badge/u-akun-cuan-melody-in-frame-show-your-symphony-de85daa2.svg)
+![rank](https://make.fun/badge/u-akun-cuan-melody-in-frame-show-your-symphony-de85daa2/rizalarkana77/melody-in-frame/rank.svg)
+![reward](https://make.fun/badge/u-akun-cuan-melody-in-frame-show-your-symphony-de85daa2/rizalarkana77/melody-in-frame/reward.svg)
+
 Entry for the make.fun competition
 `u-akun-cuan-melody-in-frame-show-your-symphony-de85daa2`
 ("Melody in Frame: Show Your SYMPHONY Prelude Notes", $10 prize pool, free entry).
